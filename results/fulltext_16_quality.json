@@ -1,0 +1,56 @@
+{
+  "document_count": 16,
+  "full_pdf_documents": 16,
+  "pdf_number_matched": 16,
+  "sample_only_documents": 0,
+  "word_count": {
+    "min": 433,
+    "median": 629,
+    "max": 1027
+  },
+  "duplicate_numbers": [],
+  "duplicate_pdf_hashes": [],
+  "field_audit": {
+    "documents": 16,
+    "field_provenance": {
+      "description": {
+        "body_before_sections": 6,
+        "explicit_heading": 10
+      },
+      "causes": {
+        "heuristic_cue_sentences": 3,
+        "missing": 1,
+        "explicit_heading": 12
+      },
+      "corrective_actions": {
+        "explicit_recommendation_phrase": 16
+      }
+    }
+  },
+  "review_flags": [
+    {
+      "id": "bsee-481",
+      "flags": [
+        "causal_field_heuristic_review_pdf"
+      ]
+    },
+    {
+      "id": "bsee-484",
+      "flags": [
+        "no_extracted_causal_field_review_pdf"
+      ]
+    },
+    {
+      "id": "bsee-500",
+      "flags": [
+        "causal_field_heuristic_review_pdf"
+      ]
+    },
+    {
+      "id": "bsee-503",
+      "flags": [
+        "causal_field_heuristic_review_pdf"
+      ]
+    }
+  ]
+}

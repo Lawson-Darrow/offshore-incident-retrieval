@@ -1,0 +1,181 @@
+{
+  "document_count": 16,
+  "query_count": 20,
+  "full_pdf_document_count": 16,
+  "corpus_type": "pdf_byte_backed_text_requires_screening",
+  "source_provenance_types": [
+    "official_pdf_verified_against_page_index"
+  ],
+  "method_settings": {
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "bm25f_style": {
+      "k1": 1.5,
+      "field_weights": {
+        "title": 0.5,
+        "description": 1.0,
+        "causes": 1.5,
+        "corrective_actions": 1.5
+      }
+    },
+    "dense": "sentence-transformers/all-MiniLM-L6-v2 (150-word chunks, 30-word overlap)",
+    "hybrid": "reciprocal rank fusion k=60",
+    "lsa": "EXPLORATORY offline TF-IDF unigram/bigram + truncated SVD (max 8 components, fixed random_state=410); fitted on unsupervised current corpus, NOT pretrained neural embeddings",
+    "lsa_hybrid": "RRF k=60 of BM25 and offline LSA ranks; NOT the planned MiniLM hybrid",
+    "relevance": "0=irrelevant; 1=partially relevant; 2=highly relevant"
+  },
+  "judgments": {
+    "judged_pairs": 320,
+    "total_pairs": 320,
+    "judgment_coverage": 1.0,
+    "policy": "exhaustive",
+    "zero_relevant_queries": [],
+    "per_query": {
+      "q01": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 4
+      },
+      "q02": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 5
+      },
+      "q03": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 4
+      },
+      "q04": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 5
+      },
+      "q05": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 3
+      },
+      "q06": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 4
+      },
+      "q07": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 4
+      },
+      "q08": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 13
+      },
+      "q09": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 6
+      },
+      "q10": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 5
+      },
+      "q11": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 2
+      },
+      "q12": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 1
+      },
+      "q13": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 4
+      },
+      "q14": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 2
+      },
+      "q15": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 5
+      },
+      "q16": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 1
+      },
+      "q17": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 4
+      },
+      "q18": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 6
+      },
+      "q19": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 1
+      },
+      "q20": {
+        "judged": 16,
+        "missing": 0,
+        "relevant": 5
+      }
+    }
+  },
+  "judgment_validation_scope": "Single full-text review covering all 320 query-report pairs. All positive grades carry PDF page evidence. No independent human validation.",
+  "metrics": {
+    "bm25": {
+      "P@5": 0.52,
+      "nDCG@10": 0.809728,
+      "MRR": 0.866667
+    },
+    "dense": {
+      "P@5": 0.53,
+      "nDCG@10": 0.794937,
+      "MRR": 0.854167
+    },
+    "hybrid": {
+      "P@5": 0.57,
+      "nDCG@10": 0.824817,
+      "MRR": 0.9125
+    },
+    "field_bm25": {
+      "P@5": 0.49,
+      "nDCG@10": 0.824613,
+      "MRR": 0.9
+    },
+    "field_hybrid": {
+      "P@5": 0.53,
+      "nDCG@10": 0.826229,
+      "MRR": 0.9125
+    }
+  },
+  "warning": null,
+  "sample_only": false,
+  "interpretation_warning": null,
+  "neural_encoder": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "sha256": {
+      "onnx/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "backend": "onnxruntime CPU, float32",
+    "pooling": "masked mean and L2 normalization"
+  },
+  "qrels_file": "fulltext_reviewed.csv",
+  "qrels_sha256": "eeea8f1c63bdb6ead39e3566e5bcacec03de65eb49d5021c1b3321adfa46a18e"
+}
