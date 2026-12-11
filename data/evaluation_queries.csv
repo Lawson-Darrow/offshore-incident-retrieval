@@ -1,0 +1,21 @@
+query_id,query
+q01,What prior offshore maintenance incidents involved pressure being released unexpectedly from equipment?
+q02,Find cases where corrosion or degraded components created a dropped-object hazard.
+q03,Which reports describe inadequate energy isolation before work began?
+q04,Look for injuries associated with lifting equipment or suspended loads.
+q05,What incidents involved unexpected ignition during electrical maintenance?
+q06,Find equipment fires linked to failures or bypasses of protective systems.
+q07,Which offshore events involved gas escaping from damaged or fatigued piping?
+q08,What incidents could have been prevented by a better job safety analysis?
+q09,Find accidents in which the crew did not follow equipment manufacturer maintenance procedures.
+q10,Which reports discuss inadequate inspection of cranes or lifting components?
+q11,Find gas-line work incidents caused by mistaken assumptions about pressure state.
+q12,What offshore incidents involved weather affecting operational safety?
+q13,Find cases where communication problems between contractors and operators contributed to an injury.
+q14,Which reports discuss unsafe procedures during welding or hot work?
+q15,What equipment failures led to a fire or explosion on an offshore installation?
+q16,Find incidents involving unsafe helicopter landing or helideck conditions.
+q17,Which cases involve failure to verify that electrical equipment was de-energized?
+q18,Find cases where unsuitable tools or incorrect equipment ratings created hazards offshore.
+q19,Find examples of dangerous fatigue cracking under repeated mechanical vibration.
+q20,What corrective actions help prevent recurrence of dropped loads during offshore work?
