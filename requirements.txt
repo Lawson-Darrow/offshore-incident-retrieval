@@ -1,0 +1,4 @@
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+pymupdf>=1.24,<2
+numpy>=1.26,<3

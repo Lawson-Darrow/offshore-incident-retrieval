@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+/data/cache/
+/data/pdfs/
+/data/collected_alerts.jsonl
+/data/judgments_to_fill.csv
+/results/*
+!/results/fulltext_16_reviewed.json
+!/results/fulltext_16_reviewed_per_query.csv
+!/results/fulltext_16_quality.json
+/models/minilm/onnx/
+/models/minilm/vocab.txt
+/models/minilm/.cache/
+/data/my_review.csv
