@@ -1,0 +1,4 @@
+Unmodified model and vocabulary from sentence-transformers/all-MiniLM-L6-v2.
+License: Apache License 2.0 (model card).
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+File hashes are checked by incident_retrieval/onnx_minilm.py.
